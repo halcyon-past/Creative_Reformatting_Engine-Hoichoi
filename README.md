@@ -22,6 +22,8 @@ Built by **[Aritro Saha](https://openworld.aritro.cloud)**
 
 ---
 
+> **Note:** Independent hackathon / prototype project inspired by OTT media workflows — built from scratch with no proprietary code or affiliation.
+
 A media pipeline that takes one master image or video and produces every
 platform-ready ratio — **16:9, 1:1, 9:16, 4:5** — with subject-aware smart crop,
 a clean still pulled from video, and a subject-tracked, active-speaker-aware
